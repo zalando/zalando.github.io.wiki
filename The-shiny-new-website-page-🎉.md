@@ -33,6 +33,7 @@ We have a new landing page for [opensource.zalando.com](https://opensource.zalan
 - Get Jobs from Greenhouse API.
 - Make `store.js` immutable.
 - Refactor `index.js`.
+- Update `<object>` tag for SVG to `<img>` tag.
 
 
 
